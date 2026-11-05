@@ -1,0 +1,1 @@
+[recommmended](https://docs.renovatebot.com/presets-config/#configrecommended)
